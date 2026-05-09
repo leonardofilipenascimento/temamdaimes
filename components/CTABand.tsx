@@ -12,7 +12,7 @@ export default function CTABand() {
         </p>
         <div className="flex flex-wrap justify-center gap-4">
           <Link
-            href="https://wa.me/5571984287772?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento."
+            href="https://wa.me/5571986462207?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento."
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold px-6 py-3 rounded-lg transition-colors"

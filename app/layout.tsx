@@ -61,11 +61,11 @@ const jsonLd = {
   description:
     "Locação de andaimes tubulares, escoramento metálico e containers para obras em Salvador, BA.",
   url: siteUrl,
-  telephone: "+55-71-98428-7772",
+  telephone: "+55-71-98646-2207",
   email: "erlanpereiracaminhoneiro@gmail.com",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Rua 2 de Fevereiro, 71 – Ed. Palma, Sala 102",
+    streetAddress: "Rua das Acácias, 100 – Centro",
     addressLocality: "Salvador",
     addressRegion: "BA",
     addressCountry: "BR",

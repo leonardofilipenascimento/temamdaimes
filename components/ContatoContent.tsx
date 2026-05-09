@@ -27,7 +27,7 @@ export default function ContatoContent() {
     const text = encodeURIComponent(
       `Olá! Meu nome é *${nome}*.\n📱 Telefone: ${tel || "não informado"}\n📧 Email: ${email || "não informado"}\n🔧 Serviço: ${servico || "não informado"}\n\n${msg}`
     );
-    window.open(`https://wa.me/5571984287772?text=${text}`, "_blank");
+    window.open(`https://wa.me/5571986462207?text=${text}`, "_blank");
   };
 
   return (
@@ -148,13 +148,13 @@ export default function ContatoContent() {
 
             <div className="flex flex-col gap-4">
               <a
-                href="tel:+5571984287772"
+                href="tel:+5571986462207"
                 className="flex items-start gap-4 bg-white rounded-2xl p-5 shadow-sm border border-gray-100 hover:border-brand-orange transition-colors group"
               >
                 <span className="text-2xl">📞</span>
                 <div>
                   <p className="font-semibold text-brand-black group-hover:text-brand-orange transition-colors">Telefone / WhatsApp</p>
-                  <p className="text-gray-500 text-sm">(71) 98428-7772</p>
+                  <p className="text-gray-500 text-sm">(71) 98646-2207</p>
                 </div>
               </a>
 
@@ -173,7 +173,7 @@ export default function ContatoContent() {
                 <span className="text-2xl">📍</span>
                 <div>
                   <p className="font-semibold text-brand-black">Endereço</p>
-                  <p className="text-gray-500 text-sm">Rua 2 de Fevereiro, 71 – Ed. Palma, Sala 102</p>
+                  <p className="text-gray-500 text-sm">Rua das Acácias, 100 – Centro</p>
                   <p className="text-gray-500 text-sm">Salvador, BA</p>
                 </div>
               </div>
@@ -190,7 +190,7 @@ export default function ContatoContent() {
                 <span className="text-2xl">🏢</span>
                 <div>
                   <p className="font-semibold text-brand-black">CNPJ</p>
-                  <p className="text-gray-500 text-sm">42.746.715/0001-38</p>
+                  <p className="text-gray-500 text-sm">00.000.000/0000-00</p>
                 </div>
               </div>
             </div>

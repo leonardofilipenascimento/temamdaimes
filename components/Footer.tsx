@@ -17,7 +17,7 @@ export default function Footer() {
             Locação de andaimes, escoramentos e containers em Salvador e região.
             Qualidade, segurança e pontualidade na entrega.
           </p>
-          <p className="text-xs text-gray-500 mt-3">CNPJ: 42.746.715/0001-38</p>
+          <p className="text-xs text-gray-500 mt-3">CNPJ: 00.000.000/0000-00</p>
         </div>
 
         {/* Navigation */}
@@ -49,13 +49,13 @@ export default function Footer() {
           <h3 className="text-white font-semibold mb-4">Contato</h3>
           <ul className="flex flex-col gap-3 text-sm">
             <li>
-              <a href="tel:+5571984287772" className="flex items-start gap-2 hover:text-brand-orange transition-colors">
+              <a href="tel:+5571986462207" className="flex items-start gap-2 hover:text-brand-orange transition-colors">
                 <span className="mt-0.5">&#128222;</span>
-                <span>(71) 98428-7772</span>
+                <span>(71) 98646-2207</span>
               </a>
             </li>
             <li>
-              <a href="https://wa.me/5571984287772" target="_blank" rel="noopener noreferrer" className="flex items-start gap-2 hover:text-brand-orange transition-colors">
+              <a href="https://wa.me/5571986462207" target="_blank" rel="noopener noreferrer" className="flex items-start gap-2 hover:text-brand-orange transition-colors">
                 <span className="mt-0.5">&#128172;</span>
                 <span>WhatsApp</span>
               </a>
@@ -68,7 +68,7 @@ export default function Footer() {
             </li>
             <li className="flex items-start gap-2">
               <span className="mt-0.5">&#128205;</span>
-              <span>Rua 2 de Fevereiro, 71 – Ed. Palma, Sala 102 – Salvador, BA</span>
+              <span>Rua das Acácias, 100 – Centro – Salvador, BA</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="mt-0.5">&#128336;</span>
